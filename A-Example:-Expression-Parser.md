@@ -197,5 +197,5 @@ Now we could parse expressions like this:
   }
 ```
 
-The source in [Expression Spec](https://github.com/MarchLiu/jaskell-dotty/blob/master/src/test/scala/jaskell/expression/ExpressionSpec.scala).
+Full source in [Expression Spec](https://github.com/MarchLiu/jaskell-dotty/blob/master/src/test/scala/jaskell/expression/ExpressionSpec.scala).
 

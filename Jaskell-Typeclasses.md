@@ -52,7 +52,7 @@ given seqU: SeqU with {
 
 ```
 
-# Applicative
+## Applicative
 
 In latest Haskell, Applicative is supper class of monad. I make them as same.
 
@@ -115,7 +115,7 @@ given tryApplictive[Arg]: Applicative[[Result] =>> Arg => Try[Result]] with {
 
 With Applicative, I could create some clean code for state transform and assign.
 
-# Monad
+## Monad
 
 Monad just like dotty document.
 
